@@ -11,10 +11,10 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Computer Science Student
+- 🎓 Master of Computer Science 
 - 💻 Interested in Programming and Technology
 - 📊 Interested in Data Analytics and Data Science
-- 🌱 Currently learning Python, SQL and Web Development
+- 🌱 Currently learning Python, SQL and devops 
 - 🚀 Working on beginner-friendly projects
 - 🎯 Goal: Become a Developer
 - 📫 Reach me: Keyan7885@gmail.com
@@ -57,7 +57,7 @@
 | Student Mark Entry System | Manage student Marks | HTML,CSS,Js / MySQL |
 | Weather Application | Live Weather data | MERN Stack |
 | E_Com (Sleepkart) | Website For order Mat | PHP / MySQL |
-| Portfolio Website | Personal portfolio webpage | HTML / CSS / JS |
+| Portfolio Website | Personal portfolio webpage | React /MangoDB |
 
 ---
 
