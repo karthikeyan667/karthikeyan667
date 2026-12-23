@@ -54,9 +54,9 @@
 
 | Project | Description | Technology |
 |---|---|---|
-| Student Management System | Manage student records | Python / MySQL |
-| Social Media Data Analysis | Analyze social media data | Python |
-| PHP Login Page | Simple user login system | PHP / MySQL |
+| Student Mark Entry System | Manage student Marks | HTML,CSS,Js / MySQL |
+| Weather Application | Live Weather data | MERN Stack |
+| E_Com (Sleepkart) | Website For order Mat | PHP / MySQL |
 | Portfolio Website | Personal portfolio webpage | HTML / CSS / JS |
 
 ---
