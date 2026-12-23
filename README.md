@@ -1,7 +1,7 @@
 
 <!-- PROFILE HEADER -->
-<h1 align="center">Hi 👋, I'm YOUR NAME</h1>
-<h3 align="center">Computer Science Student | Aspiring Data Analyst</h3>
+<h1 align="center">Hi 👋, I'm Karthikeyan B</h1>
+<h3 align="center">Computer Science Student | Aspiring Software Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+Python+%26+Data+Analytics;Building+Projects+and+Learning+Every+Day" />
@@ -16,8 +16,8 @@
 - 📊 Interested in Data Analytics and Data Science
 - 🌱 Currently learning Python, SQL and Web Development
 - 🚀 Working on beginner-friendly projects
-- 🎯 Goal: Become a Data Analyst
-- 📫 Reach me: YOUR_EMAIL
+- 🎯 Goal: Become a Developer
+- 📫 Reach me: Keyan7885@gmail.com
 
 ---
 
@@ -72,10 +72,10 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/karthikeyan667">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:keyan7885@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
